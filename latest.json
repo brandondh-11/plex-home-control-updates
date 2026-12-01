@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/bccd50fc735c93802d664ea61a2bcb0f41e53a96/control-0.6.1.py",
-  "sha256": "f865cd68c2bbfb5c2f33a6161a1db2d86f692fad8e8b8b3cf3add65f30b3a29e",
-  "notes": "Modern rounded buttons, Segoe UI typography, custom app icon and Create desktop shortcut button."
+  "version": "0.6.4",
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/70a95cfab800590e3374f284414d5aa59e398b86/control-0.6.4-online.py",
+  "sha256": "630f484b6d1f236b08e3e747f13e732dc5c9f951600fe2b4adecef78780d4049",
+  "notes": "Settings gear, current playback and account progress, recently added libraries, error report with Share Copy Clear, automatic desktop shortcut, Material-inspired interface."
 }
