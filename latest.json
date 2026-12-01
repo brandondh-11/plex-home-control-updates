@@ -1,6 +1,5 @@
 {
-  "version": "0.6.4",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/70a95cfab800590e3374f284414d5aa59e398b86/control-0.6.4-online.py",
-  "sha256": "630f484b6d1f236b08e3e747f13e732dc5c9f951600fe2b4adecef78780d4049",
-  "notes": "Settings gear, current playback and account progress, recently added libraries, error report with Share Copy Clear, automatic desktop shortcut, Material-inspired interface."
+  "version": "0.7.2",
+  "manual_install": true,
+  "notes": "Removes Currently watching from Windows and mobile. Requires ZIP installation because the existing updater cannot replace mobile.html and webhost.py."
 }
