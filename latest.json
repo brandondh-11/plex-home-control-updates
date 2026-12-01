@@ -1,0 +1,6 @@
+{
+  "version": "0.4",
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/main/control.py",
+  "sha256": "76f82606e9d6a30b50800b8c84bff8197210ccb744442c69d04f2e41ee2682a6",
+  "notes": "Modern interface and improved device command handling. Startup launcher improvements require the v0.4 ZIP."
+}
