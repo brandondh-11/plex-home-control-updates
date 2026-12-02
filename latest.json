@@ -1,7 +1,7 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/1abebead7b19c13cdb91a46970e870223dc45080/packages/PlexHomeControl-v0.8.6.zip",
-  "sha256": "bde0bc4e9af0d946e1a5f16da6f39b36d8efc0a5fba028030433e2cb86ba7828",
-  "notes": "Keep companion signed in on trusted HTTPS for up to 90 days; retry temporarily unavailable connections without discarding sign-in; normalize spoken titles, country qualifiers and release years, and request clarification for ambiguous titles. Existing room and Nest configuration retained."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a6f1238a2216f7a4cc62ec0868506ef78570db7e/packages/PlexHomeControl-v0.8.7.zip",
+  "sha256": "81c182ed83f75c615ec454f246f6d7b2ce5856dafa7ac53d15d093d3dba03f9d",
+  "notes": "Play the next unwatched regular episode using Plex watch history; accept natural pause/resume/stop room commands; recognize unique partial movie titles such as Ali G and correct common play-command transcription errors; use explicit Android media session actions."
 }
