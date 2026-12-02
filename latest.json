@@ -3,5 +3,5 @@
   "format": "zip",
   "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/66b29609a1bee79b40ab8a2ed15962c8e9dfdd6f/packages/PlexHomeControl-v0.8.2.zip",
   "sha256": "6d57fe745d97ae8453b275f1c42fd00fd8fbd5bfd21ee2f2311ec07614a354ab",
-  "notes": "Plex Home Control 0.8.2"
+  "notes": "Dark blue rounded tooltips; readable status footer with full diagnostics; wake and open Plezy using documented link and launcher alternatives; verify foreground app without misreporting the device as disconnected."
 }
