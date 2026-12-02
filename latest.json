@@ -3,5 +3,5 @@
   "format": "zip",
   "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/9d7ebba6040cdf571a84f11975bef990f6e32803/packages/PlexHomeControl-v0.8.3.zip",
   "sha256": "6431b0a67a85026182d5d0f6b93cb9f9a0bfd60574df57635d064f631a88b93a",
-  "notes": "Plex Home Control 0.8.3"
+  "notes": "Blue themed in-app update dialog; companion microphone and typed voice commands; Plex title matching and Plezy playback links; room-specific optional Nest announcements and artwork after confirmed playback; authenticated Home Assistant bridge and setup instructions."
 }
