@@ -1,7 +1,7 @@
 {
-  "version": "0.7.8",
+  "version": "0.7.9",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/e9e7019ffe6792d05e7badcd9dc35b8fe1667dab/packages/PlexHomeControl-v0.7.8.zip",
-  "sha256": "10afa837a7a5effa65b4a1cd95b0a6c7fc8ff78ffa334a39ca4e5742c70bd79e",
-  "notes": "Fix button focus background and compact Settings layout."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a8bb4c43f66819670d05077089e94bd2a497b3de/packages/PlexHomeControl-v0.7.9.zip",
+  "sha256": "2d6872b9734e86ad31f6152a42209d8c9f86b5c1884a7fb2e16cb5a0592da323",
+  "notes": "Plex Home Control 0.7.9"
 }
