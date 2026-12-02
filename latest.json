@@ -1,7 +1,7 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/56fdd5d0d966318396ee7b6e42462d9ef27e4f05/packages/PlexHomeControl-v0.8.1.zip",
-  "sha256": "7095533622aa2cf284c64577870823bc170ce6ea1751201b6326b719b1c22255",
-  "notes": "Faster desktop rendering with lightweight rounded vector buttons; fixed-size internal pages; immediate command feedback; passive ADB health checks; cached device authorization; faster launch checks and UI delay diagnostics."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/66b29609a1bee79b40ab8a2ed15962c8e9dfdd6f/packages/PlexHomeControl-v0.8.2.zip",
+  "sha256": "6d57fe745d97ae8453b275f1c42fd00fd8fbd5bfd21ee2f2311ec07614a354ab",
+  "notes": "Plex Home Control 0.8.2"
 }
