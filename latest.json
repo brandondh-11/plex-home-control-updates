@@ -1,7 +1,7 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a6f1238a2216f7a4cc62ec0868506ef78570db7e/packages/PlexHomeControl-v0.8.7.zip",
-  "sha256": "81c182ed83f75c615ec454f246f6d7b2ce5856dafa7ac53d15d093d3dba03f9d",
-  "notes": "Play the next unwatched regular episode using Plex watch history; accept natural pause/resume/stop room commands; recognize unique partial movie titles such as Ali G and correct common play-command transcription errors; use explicit Android media session actions."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/b8b2e4fdd6337d980ae182153fb25e6b517d9869/packages/PlexHomeControl-v0.8.8.zip",
+  "sha256": "88ebe9a16b663015b4484d2972ccc966bd8aefc99ce8a946800086ff71400fe1",
+  "notes": "Optional OpenAI GPT-Realtime-2.1 voice interpretation; GPT-6.2 Sol for typed commands; GPT-Transcribe fallback; private API key configuration inside Windows Settings, validated local Plex playback, and retained local voice fallback. Requires a separately billed OpenAI API project key."
 }
