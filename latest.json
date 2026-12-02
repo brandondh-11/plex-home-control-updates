@@ -1,7 +1,7 @@
 {
-  "version": "0.8.5",
+  "version": "0.8.6",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/4a4ec17e93547f00bff7eaf559935662027d674b/packages/PlexHomeControl-v0.8.5.zip",
-  "sha256": "89455e86d7c6c9e4b17797b2d00d8eeeba1aef324481faff8616c58da38cb768",
-  "notes": "Companion app PWA installation manifest, branded home-screen icons, browser Install action, offline connection notice, secure microphone guidance and optional private HTTPS setup instructions. Full Android installation requires trusted HTTPS; local HTTP remains usable."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/1abebead7b19c13cdb91a46970e870223dc45080/packages/PlexHomeControl-v0.8.6.zip",
+  "sha256": "bde0bc4e9af0d946e1a5f16da6f39b36d8efc0a5fba028030433e2cb86ba7828",
+  "notes": "Plex Home Control 0.8.6"
 }
