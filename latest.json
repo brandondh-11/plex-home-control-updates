@@ -1,5 +1,5 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.7",
   "manual_install": true,
-  "notes": "Removes Currently watching from Windows and mobile. Requires ZIP installation because the existing updater cannot replace mobile.html and webhost.py."
+  "notes": "One-time installation of the full-package updater. Future releases require a hosted ZIP, format zip and SHA-256."
 }
