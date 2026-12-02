@@ -3,5 +3,5 @@
   "format": "zip",
   "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/1abebead7b19c13cdb91a46970e870223dc45080/packages/PlexHomeControl-v0.8.6.zip",
   "sha256": "bde0bc4e9af0d946e1a5f16da6f39b36d8efc0a5fba028030433e2cb86ba7828",
-  "notes": "Plex Home Control 0.8.6"
+  "notes": "Keep companion signed in on trusted HTTPS for up to 90 days; retry temporarily unavailable connections without discarding sign-in; normalize spoken titles, country qualifiers and release years, and request clarification for ambiguous titles. Existing room and Nest configuration retained."
 }
