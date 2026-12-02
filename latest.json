@@ -3,5 +3,5 @@
   "format": "zip",
   "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/d9b832be156a1f9549df53c614599d1020c98f2d/packages/PlexHomeControl-v0.8.9.zip",
   "sha256": "eb0c0871abaf7125bbbaeb78954600cf5f06dec191545fc18db88ae71f7abde4",
-  "notes": "Plex Home Control 0.8.9"
+  "notes": "ChatGPT Live GPT-Live-1.1 conversational voice over WebRTC, spoken replies, GPT-6.2 Sol backend, validated local playback commands, retained one-shot voice fallback and existing API key settings. Default Marin voice preset; requires OpenAI API access."
 }
