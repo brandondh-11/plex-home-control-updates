@@ -1,7 +1,7 @@
 {
-  "version": "0.7.9",
+  "version": "0.8.0",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a8bb4c43f66819670d05077089e94bd2a497b3de/packages/PlexHomeControl-v0.7.9.zip",
-  "sha256": "2d6872b9734e86ad31f6152a42209d8c9f86b5c1884a7fb2e16cb5a0592da323",
-  "notes": "Green Connected status inside the Plex token and room device fields; verified authentication and device checks; editable fields and periodic status checks."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a0a10db5eaa92ef7352dd8055440422cd9d1c4bb/packages/PlexHomeControl-v0.8.0.zip",
+  "sha256": "65206effc54f8d7cf8314842c9266d0a268e85427c7e1183c5ae394f309b8579",
+  "notes": "Plex Home Control 0.8.0"
 }
