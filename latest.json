@@ -1,7 +1,7 @@
 {
-  "version": "0.8.8",
+  "version": "0.8.9",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/b8b2e4fdd6337d980ae182153fb25e6b517d9869/packages/PlexHomeControl-v0.8.8.zip",
-  "sha256": "88ebe9a16b663015b4484d2972ccc966bd8aefc99ce8a946800086ff71400fe1",
-  "notes": "Optional OpenAI GPT-Realtime-2.1 voice interpretation; GPT-6.2 Sol for typed commands; GPT-Transcribe fallback; private API key configuration inside Windows Settings, validated local Plex playback, and retained local voice fallback. Requires a separately billed OpenAI API project key."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/d9b832be156a1f9549df53c614599d1020c98f2d/packages/PlexHomeControl-v0.8.9.zip",
+  "sha256": "eb0c0871abaf7125bbbaeb78954600cf5f06dec191545fc18db88ae71f7abde4",
+  "notes": "Plex Home Control 0.8.9"
 }
