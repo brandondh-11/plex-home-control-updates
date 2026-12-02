@@ -1,5 +1,7 @@
 {
-  "version": "0.7.7",
-  "manual_install": true,
-  "notes": "One-time installation of the full-package updater. Future releases require a hosted ZIP, format zip and SHA-256."
+  "version": "0.7.8",
+  "format": "zip",
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/e9e7019ffe6792d05e7badcd9dc35b8fe1667dab/packages/PlexHomeControl-v0.7.8.zip",
+  "sha256": "10afa837a7a5effa65b4a1cd95b0a6c7fc8ff78ffa334a39ca4e5742c70bd79e",
+  "notes": "Fix button focus background and compact Settings layout."
 }
