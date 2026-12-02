@@ -3,5 +3,5 @@
   "format": "zip",
   "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/1984520cd6f81ed1c85abe7b349bbc0db11ce4a8/packages/PlexHomeControl-v0.8.4.zip",
   "sha256": "903d39afd085b415aef57212ea23a276939247687228eb3d270980e630ffedcc",
-  "notes": "Plex Home Control 0.8.4"
+  "notes": "Startup repair: open the desktop before checking or installing Plex and optional Nest dependencies; reuse available Python; repair packages separately; companion port fallback and accurate link in Settings. Existing Plex, room and Nest settings retained."
 }
