@@ -3,5 +3,5 @@
   "format": "zip",
   "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a8bb4c43f66819670d05077089e94bd2a497b3de/packages/PlexHomeControl-v0.7.9.zip",
   "sha256": "2d6872b9734e86ad31f6152a42209d8c9f86b5c1884a7fb2e16cb5a0592da323",
-  "notes": "Plex Home Control 0.7.9"
+  "notes": "Green Connected status inside the Plex token and room device fields; verified authentication and device checks; editable fields and periodic status checks."
 }
