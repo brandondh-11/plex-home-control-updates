@@ -1,7 +1,7 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "format": "zip",
-  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/a0a10db5eaa92ef7352dd8055440422cd9d1c4bb/packages/PlexHomeControl-v0.8.0.zip",
-  "sha256": "65206effc54f8d7cf8314842c9266d0a268e85427c7e1183c5ae394f309b8579",
-  "notes": "Performance and reliability audit: render the full window before showing it, asynchronous Plex and ADB commands, stable connection fields, validated room settings, independent mobile authentication, request timeouts, faster launcher checks and improved diagnostics."
+  "url": "https://raw.githubusercontent.com/brandondh-11/plex-home-control-updates/56fdd5d0d966318396ee7b6e42462d9ef27e4f05/packages/PlexHomeControl-v0.8.1.zip",
+  "sha256": "7095533622aa2cf284c64577870823bc170ce6ea1751201b6326b719b1c22255",
+  "notes": "Plex Home Control 0.8.1"
 }
